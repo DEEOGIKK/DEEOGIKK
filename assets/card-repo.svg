@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 118" width="400" height="118" role="img" aria-label="board.pemstd.versions">
+<defs>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7cf6" stop-opacity="0"/><stop offset=".5" stop-color="#ff5a5a"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="0.5" y="0.5" width="399" height="117" rx="10"/></clipPath>
+</defs>
+<style>
+.sweep{animation:sweep 4.5s ease-in-out infinite}
+@keyframes sweep{from{transform:translateX(-160px)}to{transform:translateX(400px)}}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="399" height="117" rx="10" fill="#0b0d12" stroke="#22252e"/>
+<g fill="none" stroke="#ff5a5a" stroke-width="1.6"><path d="M26 24h16a3 3 0 0 1 3 3v15H29a3 3 0 0 1-3-3z"/><path d="M29 42a3 3 0 0 1 0-6h16"/></g>
+<text x="52" y="39" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="17" font-weight="600" fill="#e6e8ef">board.pemstd.versions</text>
+<text x="24" y="68" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="12" fill="#a0a5b4">Installers and release notes</text>
+<text x="24" y="86" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="12" fill="#a0a5b4">for PEMSTD BOARD.</text>
+<text x="24" y="106" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif" font-size="11" fill="#6b7080">Repository · DEEOGIKK</text>
+<g clip-path="url(#c)"><rect class="sweep" x="0" y="114" width="160" height="3" fill="url(#beam)"/></g>
+</svg>

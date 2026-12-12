@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile graphics
 
 on:
   schedule:
@@ -15,11 +15,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Activity graph
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          YEAR=$(date -u +%Y)
+          gh api graphql \
+            -f login="${{ github.repository_owner }}" \
+            -f from="${YEAR}-01-01T00:00:00Z" \
+            -f query='query($login:String!,$from:DateTime!){user(login:$login){contributionsCollection(from:$from){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}' \
+            > calendar.json
+          python3 .github/scripts/activity.py calendar.json dist/activity.svg "${{ github.repository_owner }}"
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#c4b5fd&color_dots=#1a1033,#3b2a7a,#5b3fd1,#7c5cff,#a78bfa
+            dist/snake-dark.svg?color_snake=#ff5a5a&color_dots=#161b22,#2d2a4a,#4a3f8a,#7566d9,#a597f5
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
