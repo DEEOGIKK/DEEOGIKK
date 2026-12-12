@@ -1,25 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0d0818,100:7c5cff&text=PEMSTD&fontColor=ffffff&fontSize=52&fontAlignY=50&animation=fadeIn" alt="PEMSTD" width="100%" />
+<a href="https://pemstd.my.id"><img src="assets/banner.svg" alt="PEMSTD - Penjaga Malam Studio" width="100%" /></a>
 
-**Penjaga Malam Studio**
-
-<sub>local · solo · simple</sub>
-
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=560&height=34&lines=Penjaga+Malam+Studio;Indie+games+%C2%B7+3D+assets+%C2%B7+desktop+tools;Based+in+Tabanan%2C+Bali;local+%C2%B7+solo+%C2%B7+simple" alt="typing" />
 
 <a href="https://pemstd.my.id"><img src="https://img.shields.io/badge/Website-pemstd.my.id-7c5cff?style=for-the-badge&labelColor=0d0818" alt="Website" /></a>
-<a href="https://board.pemstd.my.id"><img src="https://img.shields.io/badge/Board-board.pemstd.my.id-a78bfa?style=for-the-badge&labelColor=0d0818" alt="PEMSTD Board" /></a>
+<a href="https://board.pemstd.my.id"><img src="https://img.shields.io/badge/Product-PEMSTD_BOARD-a78bfa?style=for-the-badge&labelColor=0d0818" alt="PEMSTD BOARD" /></a>
+<a href="https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest"><img src="https://img.shields.io/badge/Download-Windows-5b3fd1?style=for-the-badge&labelColor=0d0818&logo=windows&logoColor=white" alt="Download" /></a>
 
 </div>
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=0:0d0818,50:7c5cff,100:0d0818" width="100%" alt="" />
 
 ## ◆ About
 
-Hi, I'm **Ogik** (`DEEOGIKK`), part of **PEMSTD / Penjaga Malam Studio**, a small indie team from Bali making games and digital art in the quiet, dark of night.
+Hi, I'm **Ogik** (`DEEOGIKK`), part of **PEMSTD / Penjaga Malam Studio**: a small indie team from Bali making games and digital art in the quiet, dark of night.
 
-Evolved from **YapGamedev** (est. 2021). We focus on horror, simulator, and survival games, plus Low-Poly & PSX style 3D assets.
+Evolved from **YapGamedev** (est. 2021), we focus on horror, simulator, and survival games, plus Low-Poly & PSX style 3D assets.
 
 | | |
 | :-- | :-- |
@@ -50,10 +47,46 @@ Node-based kanban to-do for developers: tasks, documents, flowcharts, and file c
 
 <div align="center">
 
-<a href="https://github.com/DEEOGIKK/board.pemstd.versions/releases/latest"><img src="https://img.shields.io/badge/Download-Windows_10%2F11-7c5cff?style=flat-square&labelColor=0d0818&logo=windows&logoColor=white" alt="Download" /></a>
 <img src="https://img.shields.io/badge/Tauri-v2-a78bfa?style=flat-square&labelColor=0d0818&logo=tauri&logoColor=white" alt="Tauri" />
 <img src="https://img.shields.io/badge/Rust-stable-a78bfa?style=flat-square&labelColor=0d0818&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Windows-10%2F11-7c5cff?style=flat-square&labelColor=0d0818&logo=windows&logoColor=white" alt="Windows" />
 <img src="https://img.shields.io/badge/installer-%3C5_MB-7c5cff?style=flat-square&labelColor=0d0818" alt="Size" />
+
+</div>
+
+<br />
+
+## ◆ Pinned
+
+<div align="center">
+
+<a href="https://pemstd.my.id"><img src="assets/card-site.svg" alt="pemstd.my.id" width="400" /></a>
+<a href="https://board.pemstd.my.id"><img src="assets/card-board.svg" alt="board.pemstd.my.id" width="400" /></a>
+
+<br />
+
+<a href="https://github.com/DEEOGIKK/board.pemstd.versions">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEEOGIKK&repo=board.pemstd.versions&bg_color=0d0818&title_color=a78bfa&text_color=c4b5fd&icon_color=7c5cff&border_color=2a1f4d" alt="board.pemstd.versions" width="400" />
+</a>
+
+</div>
+
+<br />
+
+## ◆ Contributions
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=DEEOGIKK&show_icons=true&hide_rank=true&count_private=true&bg_color=0d0818&title_color=a78bfa&text_color=c4b5fd&icon_color=7c5cff&border_color=2a1f4d&custom_title=Contributions%20this%20year" alt="Contributions this year" height="170" />
+<img src="https://streak-stats.demolab.com?user=DEEOGIKK&background=0D0818&border=2A1F4D&stroke=2A1F4D&ring=7C5CFF&fire=A78BFA&currStreakNum=C4B5FD&sideNums=C4B5FD&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=7F6CC0" alt="Streak" height="170" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DEEOGIKK&custom_title=Contribution%20Activity&bg_color=0d0818&color=a78bfa&line=7c5cff&point=ffffff&area=true&area_color=7c5cff&title_color=a78bfa&hide_border=true&radius=10" alt="Contribution Activity" width="100%" />
+
+<br />
+
+<img src="https://raw.githubusercontent.com/DEEOGIKK/DEEOGIKK/output/snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
 
@@ -73,22 +106,4 @@ Node-based kanban to-do for developers: tasks, documents, flowcharts, and file c
 
 </div>
 
-<br />
-
-## ◆ Pinned
-
-<div align="center">
-
-<a href="https://github.com/DEEOGIKK/board.pemstd.versions">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEEOGIKK&repo=board.pemstd.versions&theme=transparent&bg_color=0d0818&title_color=a78bfa&text_color=c4b5fd&icon_color=7c5cff&border_color=2a1f4d&hide_border=false" alt="board.pemstd.versions" />
-</a>
-
-</div>
-
-<br />
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:7c5cff,100:0d0818&section=footer&text=© 2026 PEMSTD · Penjaga Malam Studio&fontColor=c4b5fd&fontSize=14&fontAlignY=55" alt="footer" width="100%" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0d0818,100:7c5cff&text=%C2%A9%202026%20PEMSTD&fontColor=c4b5fd&fontSize=16&fontAlignY=72&animation=twinkling" width="100%" alt="footer" />
