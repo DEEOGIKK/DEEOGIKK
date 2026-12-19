@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" width="840" height="330" role="img" aria-label="Contribution activity of DEEOGIKK in 2026">
+<defs>
+<linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a5a" stop-opacity=".28"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/></linearGradient>
+<linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#ff5a5a"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7cf6" stop-opacity="0"/><stop offset=".5" stop-color="#ff5a5a"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/></linearGradient>
+<clipPath id="frame"><rect x=".5" y=".5" width="839" height="329" rx="14"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.mut{font-size:11px;fill:#6b7080}
+.lab{font-size:10px;letter-spacing:1.6px;fill:#8d92a3}
+.num{font-size:24px;font-weight:700;fill:#f1f2f6}
+.ttl{font-size:15px;font-weight:600;fill:#e6e8ef}
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.draw{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 2.4s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.area{opacity:0;animation:fade 1.2s 1.6s ease forwards}
+@keyframes fade{to{opacity:1}}
+.dot{opacity:0;animation:fade .4s 2.6s forwards}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s 2.8s ease-out infinite;opacity:0}
+@keyframes ping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(840px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="840" height="330" fill="#0b0d12"/>
+<text x="24" y="34" class="ttl">Contribution Activity</text>
+<text x="816" y="34" text-anchor="end" class="mut">@DEEOGIKK · 2026</text>
+<g class="up" style="animation-delay:0.00s">
+<rect x="24.0" y="56" width="189.0" height="58" rx="10" fill="#0f1218" stroke="#22252e"/>
+<text x="38.0" y="74" class="lab">CONTRIBUTIONS</text>
+<text x="38.0" y="100" class="num">69</text>
+<text x="74.0" y="100" class="mut">in 2026</text></g><g class="up" style="animation-delay:0.15s">
+<rect x="225.0" y="56" width="189.0" height="58" rx="10" fill="#0f1218" stroke="#22252e"/>
+<text x="239.0" y="74" class="lab">CURRENT STREAK</text>
+<text x="239.0" y="100" class="num">0</text>
+<text x="260.0" y="100" class="mut">days</text></g><g class="up" style="animation-delay:0.30s">
+<rect x="426.0" y="56" width="189.0" height="58" rx="10" fill="#0f1218" stroke="#22252e"/>
+<text x="440.0" y="74" class="lab">LONGEST STREAK</text>
+<text x="440.0" y="100" class="num">5</text>
+<text x="461.0" y="100" class="mut">days</text></g><g class="up" style="animation-delay:0.45s">
+<rect x="627.0" y="56" width="189.0" height="58" rx="10" fill="#0f1218" stroke="#22252e"/>
+<text x="641.0" y="74" class="lab">BEST DAY</text>
+<text x="641.0" y="100" class="num">20</text>
+<text x="677.0" y="100" class="mut">contributions</text></g>
+<line x1="44" x2="816" y1="290.0" y2="290.0" stroke="#ffffff" stroke-opacity=".06"/><text x="34" y="294.0" text-anchor="end" class="mut">0</text><line x1="44" x2="816" y1="236.0" y2="236.0" stroke="#ffffff" stroke-opacity=".06"/><text x="34" y="240.0" text-anchor="end" class="mut">10</text><line x1="44" x2="816" y1="182.0" y2="182.0" stroke="#ffffff" stroke-opacity=".06"/><text x="34" y="186.0" text-anchor="end" class="mut">20</text><line x1="44" x2="816" y1="128.0" y2="128.0" stroke="#ffffff" stroke-opacity=".06"/><text x="34" y="132.0" text-anchor="end" class="mut">30</text>
+<text x="44.0" y="314" text-anchor="middle" class="mut">Jan</text><text x="118.2" y="314" text-anchor="middle" class="mut">Feb</text><text x="177.6" y="314" text-anchor="middle" class="mut">Mar</text><text x="251.8" y="314" text-anchor="middle" class="mut">Apr</text><text x="311.2" y="314" text-anchor="middle" class="mut">May</text><text x="385.5" y="314" text-anchor="middle" class="mut">Jun</text><text x="444.8" y="314" text-anchor="middle" class="mut">Jul</text><text x="504.2" y="314" text-anchor="middle" class="mut">Aug</text><text x="578.5" y="314" text-anchor="middle" class="mut">Sep</text><text x="637.8" y="314" text-anchor="middle" class="mut">Oct</text><text x="697.2" y="314" text-anchor="middle" class="mut">Nov</text><text x="771.5" y="314" text-anchor="middle" class="mut">Dec</text>
+<path class="area" d="M44.0,290.0 C46.5,290.0 53.9,290.0 58.8,290.0 C63.8,290.0 68.7,290.0 73.7,290.0 C78.6,290.0 83.6,290.0 88.5,290.0 C93.5,290.0 98.4,290.0 103.4,290.0 C108.3,290.0 113.3,290.0 118.2,290.0 C123.2,290.0 128.1,290.0 133.1,290.0 C138.0,290.0 143.0,290.0 147.9,290.0 C152.9,290.0 157.8,290.0 162.8,290.0 C167.7,290.0 172.7,290.0 177.6,290.0 C182.6,290.0 187.5,290.0 192.5,290.0 C197.4,290.0 202.4,290.0 207.3,290.0 C212.3,290.0 217.2,290.0 222.2,290.0 C227.1,290.0 232.1,290.0 237.0,290.0 C241.9,290.0 246.9,290.0 251.8,290.0 C256.8,290.0 261.7,290.0 266.7,290.0 C271.6,290.0 276.6,290.0 281.5,290.0 C286.5,290.0 291.4,290.0 296.4,290.0 C301.3,290.0 306.3,290.0 311.2,290.0 C316.2,290.0 321.1,290.0 326.1,290.0 C331.0,290.0 336.0,290.0 340.9,290.0 C345.9,290.0 350.8,290.0 355.8,290.0 C360.7,287.3 365.7,273.8 370.6,273.8 C375.6,273.8 380.5,287.3 385.5,290.0 C390.4,290.0 395.4,290.0 400.3,290.0 C405.3,290.0 410.2,290.0 415.2,290.0 C420.1,290.0 425.1,290.0 430.0,290.0 C434.9,290.0 439.9,290.0 444.8,290.0 C449.8,290.0 454.7,290.0 459.7,290.0 C464.6,290.0 469.6,290.0 474.5,290.0 C479.5,290.0 484.4,290.0 489.4,290.0 C494.3,288.2 499.3,279.2 504.2,279.2 C509.2,279.2 514.1,288.2 519.1,290.0 C524.0,290.0 529.0,290.0 533.9,290.0 C538.9,290.0 543.8,290.0 548.8,290.0 C553.7,290.0 558.7,290.0 563.6,290.0 C568.6,290.0 573.5,290.0 578.5,290.0 C583.4,290.0 588.4,290.0 593.3,290.0 C598.3,290.0 603.2,290.0 608.2,290.0 C613.1,290.0 618.1,290.0 623.0,290.0 C627.9,290.0 632.9,290.0 637.8,290.0 C642.8,290.0 647.7,290.0 652.7,290.0 C657.6,290.0 662.6,290.0 667.5,290.0 C672.5,284.6 677.4,257.6 682.4,257.6 C687.3,257.6 692.3,284.6 697.2,290.0 C702.2,290.0 707.1,290.0 712.1,290.0 C717.0,290.0 722.0,290.0 726.9,290.0 C731.9,288.2 736.8,282.8 741.8,279.2 C746.7,275.6 751.7,290.0 756.6,268.4 C761.6,245.0 766.5,156.8 771.5,138.8 C776.4,128.0 781.4,135.2 786.3,160.4 C791.3,185.6 796.2,268.4 801.2,290.0 C806.1,290.0 813.5,290.0 816.0,290.0 L816.0,290 L44.0,290 Z" fill="url(#fill)"/>
+<path class="draw" d="M44.0,290.0 C46.5,290.0 53.9,290.0 58.8,290.0 C63.8,290.0 68.7,290.0 73.7,290.0 C78.6,290.0 83.6,290.0 88.5,290.0 C93.5,290.0 98.4,290.0 103.4,290.0 C108.3,290.0 113.3,290.0 118.2,290.0 C123.2,290.0 128.1,290.0 133.1,290.0 C138.0,290.0 143.0,290.0 147.9,290.0 C152.9,290.0 157.8,290.0 162.8,290.0 C167.7,290.0 172.7,290.0 177.6,290.0 C182.6,290.0 187.5,290.0 192.5,290.0 C197.4,290.0 202.4,290.0 207.3,290.0 C212.3,290.0 217.2,290.0 222.2,290.0 C227.1,290.0 232.1,290.0 237.0,290.0 C241.9,290.0 246.9,290.0 251.8,290.0 C256.8,290.0 261.7,290.0 266.7,290.0 C271.6,290.0 276.6,290.0 281.5,290.0 C286.5,290.0 291.4,290.0 296.4,290.0 C301.3,290.0 306.3,290.0 311.2,290.0 C316.2,290.0 321.1,290.0 326.1,290.0 C331.0,290.0 336.0,290.0 340.9,290.0 C345.9,290.0 350.8,290.0 355.8,290.0 C360.7,287.3 365.7,273.8 370.6,273.8 C375.6,273.8 380.5,287.3 385.5,290.0 C390.4,290.0 395.4,290.0 400.3,290.0 C405.3,290.0 410.2,290.0 415.2,290.0 C420.1,290.0 425.1,290.0 430.0,290.0 C434.9,290.0 439.9,290.0 444.8,290.0 C449.8,290.0 454.7,290.0 459.7,290.0 C464.6,290.0 469.6,290.0 474.5,290.0 C479.5,290.0 484.4,290.0 489.4,290.0 C494.3,288.2 499.3,279.2 504.2,279.2 C509.2,279.2 514.1,288.2 519.1,290.0 C524.0,290.0 529.0,290.0 533.9,290.0 C538.9,290.0 543.8,290.0 548.8,290.0 C553.7,290.0 558.7,290.0 563.6,290.0 C568.6,290.0 573.5,290.0 578.5,290.0 C583.4,290.0 588.4,290.0 593.3,290.0 C598.3,290.0 603.2,290.0 608.2,290.0 C613.1,290.0 618.1,290.0 623.0,290.0 C627.9,290.0 632.9,290.0 637.8,290.0 C642.8,290.0 647.7,290.0 652.7,290.0 C657.6,290.0 662.6,290.0 667.5,290.0 C672.5,284.6 677.4,257.6 682.4,257.6 C687.3,257.6 692.3,284.6 697.2,290.0 C702.2,290.0 707.1,290.0 712.1,290.0 C717.0,290.0 722.0,290.0 726.9,290.0 C731.9,288.2 736.8,282.8 741.8,279.2 C746.7,275.6 751.7,290.0 756.6,268.4 C761.6,245.0 766.5,156.8 771.5,138.8 C776.4,128.0 781.4,135.2 786.3,160.4 C791.3,185.6 796.2,268.4 801.2,290.0 C806.1,290.0 813.5,290.0 816.0,290.0" fill="none" stroke="url(#stroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" pathLength="2400"/>
+<circle class="ping" cx="816.0" cy="290.0" r="4" fill="#ff5a5a"/>
+<circle class="dot" cx="816.0" cy="290.0" r="4" fill="#ff5a5a" stroke="#0b0d12" stroke-width="2"/>
+<rect x="0" y="327" width="840" height="3" fill="#ffffff" opacity=".05"/>
+<rect class="sweep" x="0" y="327" width="300" height="3" fill="url(#beam)"/>
+</g>
+<rect x=".5" y=".5" width="839" height="329" rx="14" fill="none" stroke="#22252e"/>
+</svg>
